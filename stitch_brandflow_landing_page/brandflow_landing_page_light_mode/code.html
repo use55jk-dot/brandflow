@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BrandFlow | AI-Powered E-commerce Branding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-primary": "#ffffff",
+                "inverse-primary": "#8A2BE2",
+                "on-secondary-fixed": "#2e004d",
+                "on-tertiary-container": "#4d0015",
+                "tertiary": "#8A2BE2",
+                "outline-variant": "#e0e0e0",
+                "error-dim": "#d73357",
+                "error-container": "#ffe8eb",
+                "primary-dim": "#7023b8",
+                "tertiary-dim": "#7023b8",
+                "primary": "#8A2BE2",
+                "primary-fixed": "#e9ddff",
+                "on-secondary-fixed-variant": "#4d0080",
+                "surface-container-high": "#ffffff",
+                "on-tertiary": "#ffffff",
+                "on-error-container": "#490013",
+                "secondary-dim": "#7023b8",
+                "primary-container": "#e9ddff",
+                "on-primary-fixed-variant": "#2e004d",
+                "primary-fixed-dim": "#d1bcff",
+                "on-secondary-container": "#2e004d",
+                "secondary-container": "#f3ebff",
+                "surface": "#F5F5F5",
+                "inverse-surface": "#191919",
+                "tertiary-fixed": "#e9ddff",
+                "on-error": "#ffffff",
+                "surface-variant": "#eeeeee",
+                "surface-container": "#ffffff",
+                "surface-bright": "#fcfcfc",
+                "secondary-fixed-dim": "#d1bcff",
+                "secondary": "#8A2BE2",
+                "tertiary-container": "#f3ebff",
+                "inverse-on-surface": "#f5f5f5",
+                "background": "#F5F5F5",
+                "secondary-fixed": "#e9ddff",
+                "on-secondary": "#ffffff",
+                "on-primary-fixed": "#2e004d",
+                "surface-container-highest": "#f0f0f0",
+                "on-tertiary-fixed": "#2e004d",
+                "on-tertiary-fixed-variant": "#4d0080",
+                "surface-container-low": "#fafafa",
+                "on-primary-container": "#2e004d",
+                "on-surface": "#121212",
+                "surface-dim": "#e0e0e0",
+                "surface-tint": "#8A2BE2",
+                "on-background": "#121212",
+                "outline": "#757575",
+                "tertiary-fixed-dim": "#d1bcff",
+                "error": "#b3261e",
+                "on-surface-variant": "#444444",
+                "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "fontFamily": {
+                "headline": ["Space Grotesk"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #F5F5F5; color: #121212; font-family: 'Inter', sans-serif; }
+        .headline-font { font-family: 'Space Grotesk', sans-serif; }
+        .glass-panel { backdrop-filter: blur(16px); background: rgba(255, 255, 255, 0.8); border: 1px solid rgba(138, 43, 226, 0.1); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); }
+        .neon-glow { box-shadow: 0 0 40px rgba(138, 43, 226, 0.08); }
+        .primary-gradient { background: linear-gradient(135deg, #8A2BE2 0%, #a049f5 100%); }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary-container/30">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl border-b border-black/5">
+<nav class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto font-['Space_Grotesk'] tracking-tight">
+<div class="text-2xl font-bold text-on-surface tracking-tighter">BrandFlow</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-primary border-b-2 border-primary pb-1 font-semibold" href="#">Platform</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Solutions</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Case Studies</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Pricing</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="text-on-surface-variant hover:text-on-surface transition-all duration-300 font-medium">Login</button>
+<button class="primary-gradient text-white px-6 py-2 rounded-lg font-bold scale-95 active:scale-90 transition-all duration-300 shadow-lg shadow-primary/20">Get Started</button>
+</div>
+</nav>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center px-8 max-w-7xl mx-auto overflow-hidden">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<h1 class="headline-font text-6xl md:text-7xl font-bold leading-tight tracking-tighter mb-6 text-on-surface">
+                BrandFlow: Your <span class="text-primary">Identity</span>, Our Intelligence.
+            </h1>
+<p class="text-on-surface-variant text-xl md:text-2xl mb-10 max-w-xl leading-relaxed">
+                Transform your brand assets into professional social media designs in seconds using advanced AI Agents.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="primary-gradient text-white px-8 py-4 rounded font-bold text-lg hover:brightness-110 transition-all shadow-xl shadow-primary/20">
+                    Start Creating for Free
+                </button>
+<button class="bg-white border border-outline-variant px-8 py-4 rounded font-bold text-lg hover:border-primary transition-all text-on-surface shadow-sm">
+                    Watch Demo
+                </button>
+</div>
+</div>
+<div class="relative">
+<!-- Glass UI Visual Placeholder -->
+<div class="relative aspect-square rounded-full bg-gradient-to-br from-primary/10 to-transparent blur-3xl absolute -z-10"></div>
+<div class="glass-panel p-8 rounded-2xl relative border-primary/10">
+<img alt="BrandFlow Interface" class="rounded-xl w-full h-full object-cover shadow-xl" data-alt="Futuristic 3D floating glass user interface showing a logo transforming into multiple high-end social media post layouts with neon violet accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8lSRlSZkfhZbX9EIq4MsIvyejJ0tMsy3PoEMDwfo7d2yQXqSx3nqV2jNy_wAG1z4E9H-EuKMh3NBCh0CtkSNQHEnOq_VMz8-QqWyhjHoBHfQXNTDLiVeo6RNhHbB5qbAiNpWvY9ufrFS44lqS1W9-EoxtlA9QSDNVjXG_cmTjfe9P_JuaeXkQNazaWOAMQp7gwDsS9A5sBcf37QNQQpMEyoS-g2G5UyTU9atnB6rd7_unLTe2CLPvTRJUXgRpIz-AGVdTsirBFJ4"/>
+<div class="absolute -bottom-6 -right-6 bg-white p-4 rounded-xl border border-primary/20 shadow-xl animate-pulse">
+<div class="flex items-center gap-3">
+<div class="w-3 h-3 rounded-full bg-primary shadow-[0_0_10px_#8A2BE2]"></div>
+<span class="text-sm font-bold tracking-widest uppercase text-on-surface">AI Agent Active</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Agents Section -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<div class="mb-16">
+<h2 class="headline-font text-4xl font-bold mb-4 tracking-tight text-on-surface">The <span class="text-primary">Agents</span> Core</h2>
+<p class="text-on-surface-variant text-lg max-w-2xl">Specialized intelligence modules designed to automate every facet of your digital presence.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group bg-white p-8 rounded-xl border-l-4 border-transparent hover:border-primary transition-all duration-500 shadow-sm hover:shadow-xl">
+<span class="material-symbols-outlined text-4xl text-primary mb-6" data-icon="palette">palette</span>
+<h3 class="headline-font text-2xl font-bold mb-4 text-on-surface">Social Creator Agent</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">Automated design of consistent, brand-aware posts across all major social networks simultaneously.</p>
+<div class="text-primary text-sm font-bold tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all">
+                EXPLORE CAPABILITIES <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-white p-8 rounded-xl border-l-4 border-transparent hover:border-primary transition-all duration-500 shadow-sm hover:shadow-xl">
+<span class="material-symbols-outlined text-4xl text-primary mb-6" data-icon="auto_awesome">auto_awesome</span>
+<h3 class="headline-font text-2xl font-bold mb-4 text-on-surface">The Mimic Agent</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">Replicate any high-performing design style instantly while staying perfectly aligned with your core identity.</p>
+<div class="text-primary text-sm font-bold tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all">
+                EXPLORE CAPABILITIES <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-white p-8 rounded-xl border-l-4 border-transparent hover:border-primary transition-all duration-500 shadow-sm hover:shadow-xl">
+<span class="material-symbols-outlined text-4xl text-primary mb-6" data-icon="content_cut">content_cut</span>
+<h3 class="headline-font text-2xl font-bold mb-4 text-on-surface">Clean Cut Agent</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">Surgical background removal for complex products. Perfect for apparel, accessories, and tech hardware.</p>
+<div class="text-primary text-sm font-bold tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all">
+                EXPLORE CAPABILITIES <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-24 bg-white/50 border-y border-outline-variant">
+<div class="px-8 max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div class="max-w-2xl">
+<h2 class="headline-font text-5xl font-bold mb-6 tracking-tight text-on-surface">Engineered for <span class="text-primary italic">Perfection</span>.</h2>
+<p class="text-on-surface-variant text-xl">We don't just generate content; we preserve the soul of your brand through neural precision.</p>
+</div>
+<div class="bg-primary/10 p-1 px-4 rounded-full border border-primary/20 text-sm font-bold text-primary">
+                BENCHMARKED PERFORMANCE 2024
+            </div>
+</div>
+<div class="grid md:grid-cols-4 gap-12">
+<div class="space-y-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="colorize">colorize</span>
+<h4 class="font-bold text-lg text-on-surface">Extreme Accuracy in Brand Colors</h4>
+<p class="text-on-surface-variant text-sm">Neural matching ensures your exact hex codes are respected across all dynamic lighting environments.</p>
+</div>
+<div class="space-y-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="category">category</span>
+<h4 class="font-bold text-lg text-on-surface">Automatic Product Recognition</h4>
+<p class="text-on-surface-variant text-sm">Our AI detects hoodies, pens, and complex items to apply specific shadow and depth logic automatically.</p>
+</div>
+<div class="space-y-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="cloud_sync">cloud_sync</span>
+<h4 class="font-bold text-lg text-on-surface">Cloud-Based Asset Management</h4>
+<p class="text-on-surface-variant text-sm">Sync your entire brand DNA across teams with real-time updates and lightning-fast retrieval.</p>
+</div>
+<div class="space-y-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="bolt">bolt</span>
+<h4 class="font-bold text-lg text-on-surface">Cost &amp; Time Efficiency</h4>
+<p class="text-on-surface-variant text-sm">Reduce studio overhead by up to 85% while increasing content output by 10x per designer.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works Section (Bento Inspired) -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<h2 class="headline-font text-4xl font-bold mb-16 text-center text-on-surface">From Asset to <span class="text-primary">Impact</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[250px]">
+<!-- Step 1 -->
+<div class="md:col-span-8 bg-white rounded-xl p-10 flex flex-col justify-between shadow-sm border border-outline-variant/30">
+<div>
+<div class="w-10 h-10 rounded-full border-2 border-primary flex items-center justify-center text-primary font-bold mb-6">01</div>
+<h3 class="headline-font text-3xl font-bold text-on-surface">Upload Logo (AI Analyzes DNA)</h3>
+<p class="text-on-surface-variant mt-4 max-w-md">Our engine breaks down your logo into core visual components, including typography, palettes, and stylistic weight.</p>
+</div>
+<div class="flex items-center gap-4 mt-8">
+<div class="h-2 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full w-1/3 primary-gradient"></div>
+</div>
+<span class="text-xs text-primary font-bold whitespace-nowrap">ANALYZING...</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="md:col-span-4 bg-white rounded-xl p-10 flex flex-col items-center justify-center text-center shadow-sm border border-outline-variant/30">
+<div class="w-10 h-10 rounded-full border-2 border-primary flex items-center justify-center text-primary font-bold mb-6">02</div>
+<span class="material-symbols-outlined text-6xl text-primary mb-4" data-icon="database">database</span>
+<h3 class="headline-font text-xl font-bold text-on-surface">Store Profile</h3>
+<p class="text-on-surface-variant mt-2 text-sm">Secure, high-availability storage for your identity.</p>
+</div>
+<!-- Step 3 -->
+<div class="md:col-span-12 bg-white rounded-xl p-10 flex flex-col md:flex-row items-center gap-12 shadow-md border border-outline-variant/30">
+<div class="md:w-1/2">
+<div class="w-10 h-10 rounded-full border-2 border-primary flex items-center justify-center text-primary font-bold mb-6">03</div>
+<h3 class="headline-font text-3xl font-bold text-on-surface">Deploy Agents</h3>
+<p class="text-on-surface-variant mt-4">One-click deployment of your agents to produce endless variations of social content, banners, and product shoots.</p>
+</div>
+<div class="md:w-1/2 grid grid-cols-3 gap-4">
+<div class="aspect-square bg-surface-container-low rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/30" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+</div>
+<div class="aspect-square bg-surface-container-low rounded-lg flex items-center justify-center border border-primary/20">
+<span class="material-symbols-outlined text-primary" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<div class="aspect-square bg-surface-container-low rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/30" data-icon="stream">stream</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<div class="relative rounded-2xl overflow-hidden py-24 text-center px-4 bg-white border border-outline-variant shadow-2xl">
+<div class="absolute inset-0 primary-gradient opacity-5"></div>
+<div class="relative z-10">
+<h2 class="headline-font text-5xl md:text-6xl font-bold mb-8 text-on-surface">Ready to <span class="text-primary">Flow</span>?</h2>
+<p class="text-on-surface-variant text-xl mb-12 max-w-2xl mx-auto">Join 2,500+ brands using AI to scale their aesthetic impact without scaling their headcount.</p>
+<button class="primary-gradient text-white px-12 py-5 rounded-lg font-bold text-xl hover:scale-105 transition-transform shadow-xl shadow-primary/30">
+                Get Started For Free Now
+            </button>
+<p class="mt-8 text-on-surface-variant/60 text-sm">No credit card required. Cancel anytime.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white border-t border-outline-variant mt-24">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-8 py-16 max-w-7xl mx-auto font-['Inter'] text-sm text-on-surface-variant">
+<div class="space-y-6">
+<div class="text-xl font-bold text-on-surface">BrandFlow</div>
+<p class="leading-relaxed">Architecting the future of digital identity through autonomous intelligence and cinematic design principles.</p>
+<div class="flex space-x-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Twitter</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8 md:col-span-2">
+<div class="space-y-4">
+<h5 class="text-on-surface font-bold headline-font uppercase tracking-widest text-xs">Platform</h5>
+<ul class="space-y-3">
+<li><a class="hover:text-primary transition-colors" href="#">AI Agents</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Asset Manager</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Integration</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Pricing</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h5 class="text-on-surface font-bold headline-font uppercase tracking-widest text-xs">Legal &amp; Trust</h5>
+<ul class="space-y-3">
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Data Security</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">AI Ethics</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="px-8 py-8 max-w-7xl mx-auto border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4 text-xs tracking-widest text-on-surface-variant">
+<div>© 2024 BrandFlow AI. The Kinetic Void.</div>
+<div class="flex gap-8">
+<span class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-green-500"></div> SYSTEM STATUS: OPERATIONAL</span>
+<span>V2.4.1</span>
+</div>
+</div>
+</footer>
+</body></html>

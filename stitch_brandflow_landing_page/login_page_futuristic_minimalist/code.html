@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BrandFlow | Sign In</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#8523dd",
+                        "inverse-on-surface": "#555555",
+                        "on-secondary-fixed-variant": "#743391",
+                        "secondary-container": "#692886",
+                        "tertiary": "#ff8b9a",
+                        "on-error-container": "#ffb2b9",
+                        "error": "#ff6e84",
+                        "on-surface": "#ffffff",
+                        "outline-variant": "#484848",
+                        "surface-tint": "#ca98ff",
+                        "surface-dim": "#0e0e0e",
+                        "primary-container": "#c185ff",
+                        "secondary-fixed-dim": "#e9aeff",
+                        "on-surface-variant": "#ababab",
+                        "surface-container": "#191919",
+                        "surface-bright": "#2c2c2c",
+                        "on-primary": "#46007d",
+                        "on-primary-fixed-variant": "#420078",
+                        "on-tertiary-container": "#4d0015",
+                        "surface-variant": "#262626",
+                        "surface-container-lowest": "#000000",
+                        "on-secondary": "#520c70",
+                        "primary": "#ca98ff",
+                        "tertiary-dim": "#f47788",
+                        "secondary-dim": "#d18aee",
+                        "outline": "#757575",
+                        "primary-fixed": "#c185ff",
+                        "on-primary-container": "#350062",
+                        "secondary": "#e097fd",
+                        "on-tertiary-fixed-variant": "#711229",
+                        "on-error": "#490013",
+                        "on-primary-fixed": "#000000",
+                        "tertiary-fixed-dim": "#fa7c8d",
+                        "inverse-surface": "#f9f9f9",
+                        "error-dim": "#d73357",
+                        "error-container": "#a70138",
+                        "secondary-fixed": "#f0c1ff",
+                        "on-background": "#ffffff",
+                        "primary-dim": "#9c42f4",
+                        "tertiary-fixed": "#ff909e",
+                        "surface-container-low": "#131313",
+                        "on-tertiary": "#62041f",
+                        "tertiary-container": "#f7798b",
+                        "background": "#0e0e0e",
+                        "primary-fixed-dim": "#b772ff",
+                        "surface": "#0e0e0e",
+                        "on-tertiary-fixed": "#39000e",
+                        "on-secondary-fixed": "#540f72",
+                        "on-secondary-container": "#efc0ff",
+                        "surface-container-highest": "#262626",
+                        "surface-container-high": "#1f1f1f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(18, 18, 18, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(202, 152, 255, 0.2);
+        }
+        .radial-gradient-bg {
+            background: radial-gradient(circle at 50% 50%, rgba(156, 66, 244, 0.15) 0%, rgba(0, 0, 0, 1) 70%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 20px rgba(156, 66, 244, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-surface-container-lowest font-body text-on-surface overflow-hidden">
+<!-- Suppression of Nav Shells per focused task flow (Login) -->
+<main class="relative min-h-screen w-full flex items-center justify-center radial-gradient-bg p-6">
+<!-- Background Asset for Texture -->
+<div class="absolute inset-0 z-0 opacity-20 pointer-events-none">
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
+</div>
+<div class="glass-card w-full max-w-[440px] rounded-xl p-8 md:p-12 z-10 shadow-2xl">
+<!-- Brand Identity -->
+<div class="flex flex-col items-center mb-10">
+<div class="mb-4 flex items-center justify-center w-16 h-16 rounded-full bg-surface-container-highest border border-primary/20 shadow-[0_0_15px_rgba(202,152,255,0.15)]">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="deployed_code">deployed_code</span>
+</div>
+<h1 class="font-headline text-3xl font-bold tracking-tighter text-white">BrandFlow</h1>
+<p class="text-on-surface-variant text-sm mt-2 font-medium tracking-wide">ENTER THE ARCHIVE</p>
+</div>
+<!-- Login Form -->
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="block text-xs font-bold uppercase tracking-widest text-primary-fixed-dim px-1">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-lg" data-icon="mail">mail</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant text-on-surface py-4 pl-12 pr-4 rounded-lg focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/40 transition-all duration-300 placeholder:text-outline/50" placeholder="curator@brandflow.io" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-center px-1">
+<label class="block text-xs font-bold uppercase tracking-widest text-primary-fixed-dim">Password</label>
+<a class="text-[10px] uppercase font-bold text-outline hover:text-primary transition-colors" href="#">Forgot?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-lg" data-icon="lock">lock</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant text-on-surface py-4 pl-12 pr-4 rounded-lg focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/40 transition-all duration-300 placeholder:text-outline/50" placeholder="••••••••••••" type="password"/>
+</div>
+</div>
+<button class="w-full bg-gradient-to-br from-primary-dim to-primary text-on-primary py-4 rounded-lg font-bold tracking-tight glow-hover hover:scale-[1.02] active:scale-[0.98] transition-all duration-200" type="submit">
+                    Sign In
+                </button>
+</form>
+<div class="relative my-10">
+<div class="absolute inset-0 flex items-center">
+<span class="w-full border-t border-outline-variant/30"></span>
+</div>
+<div class="relative flex justify-center text-xs uppercase tracking-[0.2em]">
+<span class="bg-surface-container-low px-4 text-outline font-medium">Or continue with</span>
+</div>
+</div>
+<!-- Social Provider -->
+<button class="w-full bg-transparent border border-outline-variant hover:border-primary/50 text-on-surface py-3.5 rounded-lg flex items-center justify-center gap-3 transition-all duration-300 group">
+<img alt="Google Logo" class="w-5 h-5 opacity-80 group-hover:opacity-100 transition-opacity" data-alt="minimalist google logo icon for social login integration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzPV3bYsSg3CMcAaSZXIvY06stZk3d0Hb9OXRH4uuztzTkq_JsmZUxRFLz2lNrKzWc3NUOfoE4ODLGBsLVsXOnDHgTS8CxkVQfwGpuIktPVMY97O0I8SsnPcRPr-1DTFWzD9DGDYcutBwqGr2UA5tw-m_0wT29QP9AiK4d81pFfcIIhktGne3piJhnGo_rvMSC4GiTwb5Pno8kQ6stkiHDJXTCcP2lZ_khAnT73yM3CHpi-lon0VTyMe6w6ah1FZz7kaghxXQ5ooo"/>
+<span class="font-medium text-sm tracking-wide">Continue with Google</span>
+</button>
+<!-- Footer Toggle -->
+<div class="mt-10 text-center">
+<p class="text-on-surface-variant text-sm font-medium">
+                    Don't have an account? 
+                    <a class="text-primary hover:text-primary-container transition-colors font-bold ml-1" href="#">Sign up</a>
+</p>
+</div>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute top-20 left-20 w-64 h-64 bg-primary/5 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="absolute bottom-20 right-20 w-96 h-96 bg-primary-dim/10 rounded-full blur-[120px] pointer-events-none"></div>
+<!-- Semantic Metadata Asset -->
+<div class="hidden">
+<img alt="Digital connection abstraction" data-alt="futuristic abstract nodes and lines connecting in a deep purple digital void with shallow depth of field and neon glows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFTQLn_1v152Q7Lxry_ERupRALVt0dJRK4nk8mXIcFPawlrWWNdJ1NbhGp16qPYjCQXaBP8ba0hMISQjg7hNvCn3bv3jSGPuQj3Md6iMYn1CUhzXQGdpY6KY7AEtyTGUAZBR013WgGvMt_hCDKCPuJfK-3V9di9O_56VtAfy-0qKTBXs6AkGu8KSe37aH8vF82jj6axL_Gp81DWvDvtz8FCzMwGhbDgEnpAa33yUBWfYtCApadR825T7IBQBPYm3ybltbO-j7jmbA"/>
+</div>
+</main>
+</body></html>

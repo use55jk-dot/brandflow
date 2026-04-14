@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Brand DNA | Creative Studio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#f3f3f3",
+                        "surface": "#ffffff",
+                        "inverse-surface": "#1a1c1c",
+                        "inverse-on-surface": "#f9f9f9",
+                        "surface-container-highest": "#e6e6e6",
+                        "on-secondary-fixed-variant": "#6e00c1",
+                        "surface-tint": "#8a2be2",
+                        "on-surface-variant": "#4c4354",
+                        "error-dim": "#ba1a1a",
+                        "on-tertiary-container": "#2e1100",
+                        "tertiary-container": "#ffdcbe",
+                        "surface-bright": "#f9f9f9",
+                        "on-primary-fixed": "#ffffff",
+                        "primary": "#8a2be2",
+                        "surface-dim": "#ded8e1",
+                        "secondary-dim": "#6e00c1",
+                        "secondary-container": "#f3e8ff",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f9f9f9",
+                        "secondary": "#8a2be2",
+                        "tertiary": "#8d4f00",
+                        "primary-fixed": "#8a2be2",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffdcbe",
+                        "background": "#f9f9f9",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "on-tertiary-fixed-variant": "#2e1100",
+                        "tertiary-fixed-dim": "#ffb77c",
+                        "secondary-fixed-dim": "#d2bcff",
+                        "secondary-fixed": "#eaddff",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c9c5d0",
+                        "outline": "#79747e",
+                        "primary-dim": "#6e00c1",
+                        "surface-container-high": "#ece6f0",
+                        "primary-fixed-dim": "#d2bcff",
+                        "on-primary-container": "#24005a",
+                        "on-secondary-fixed": "#24005a",
+                        "on-error-container": "#410002",
+                        "tertiary-dim": "#ffb77c",
+                        "on-tertiary-fixed": "#2e1100",
+                        "on-background": "#1a1c1c",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e7e0eb",
+                        "on-secondary-container": "#24005a",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#24005a",
+                        "primary-container": "#eaddff",
+                        "inverse-primary": "#d2bcff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "4px",
+                        "lg": "4px",
+                        "xl": "4px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .void-gradient-primary {
+            background: linear-gradient(135deg, #6e00c1 0%, #8a2be2 100%);
+        }
+        .dashed-border {
+            background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='4' ry='4' stroke='%238a2be2' stroke-width='2' stroke-dasharray='8%2c 8' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- SideNavBar Anchor -->
+<nav class="fixed left-0 top-0 h-screen w-64 bg-white border-r border-[#8a2be2]/15 flex flex-col py-6 px-4 z-50">
+<div class="px-4 mb-8">
+<span class="font-['Space_Grotesk'] text-2xl font-bold text-[#1a1c1c]">BrandFlow</span>
+<p class="text-[10px] text-[#6e00c1] font-medium tracking-[0.2em] uppercase mt-1 opacity-80">Creative Intelligence</p>
+</div>
+<div class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 rounded text-[#4c4354] hover:bg-[#f3f3f3] hover:text-[#6e00c1] transition-all duration-200 ease-in-out font-['Inter'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<!-- Active Tab: Brand DNA -->
+<a class="flex items-center gap-3 px-4 py-3 rounded text-[#6e00c1] bg-[#f3f3f3] border-r-4 border-[#6e00c1] transition-all duration-200 ease-in-out font-['Inter'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined">fingerprint</span>
+<span>Brand DNA</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded text-[#4c4354] hover:bg-[#f3f3f3] hover:text-[#6e00c1] transition-all duration-200 ease-in-out font-['Inter'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined">palette</span>
+<span>Creative Studio</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded text-[#4c4354] hover:bg-[#f3f3f3] hover:text-[#6e00c1] transition-all duration-200 ease-in-out font-['Inter'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span>Assets Library</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded text-[#4c4354] hover:bg-[#f3f3f3] hover:text-[#6e00c1] transition-all duration-200 ease-in-out font-['Inter'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+</div>
+<div class="mt-auto px-4">
+<button class="void-gradient-primary w-full py-3 rounded text-white font-headline font-bold text-sm shadow-lg shadow-primary/20 hover:opacity-90 transition-opacity">
+                Upgrade to Pro
+            </button>
+<div class="mt-6 flex items-center gap-3 py-2 text-[#4c4354] cursor-pointer hover:text-[#6e00c1] transition-colors">
+<span class="material-symbols-outlined">light_mode</span>
+<span class="font-headline text-sm tracking-tight">Theme Toggle</span>
+</div>
+</div>
+</nav>
+<!-- TopAppBar Anchor -->
+<header class="flex justify-between items-center px-8 h-16 w-[calc(100%-16rem)] ml-64 sticky top-0 z-40 bg-[#f9f9f9] shadow-[0px_20px_40px_rgba(138,43,226,0.06)] font-['Space_Grotesk'] font-bold text-lg">
+<div class="flex items-center gap-8">
+<h1 class="text-[#1a1c1c] text-xl font-bold tracking-tighter">Creative Studio</h1>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-[#4c4354] hover:text-[#6e00c1] transition-colors text-sm" href="#">Social Creator</a>
+<a class="text-[#4c4354] hover:text-[#6e00c1] transition-colors text-sm" href="#">Mimic Pro</a>
+<a class="text-[#4c4354] hover:text-[#6e00c1] transition-colors text-sm" href="#">Background Remover</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="bg-[#f3f3f3] border-none rounded-full pl-10 pr-4 py-1.5 text-sm w-64 focus:ring-1 focus:ring-primary transition-all" placeholder="Search resources..." type="text"/>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#4c4354] cursor-pointer hover:text-[#6e00c1] active:scale-95 transition-all">notifications</span>
+<span class="material-symbols-outlined text-[#4c4354] cursor-pointer hover:text-[#6e00c1] active:scale-95 transition-all">help_outline</span>
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95">account_circle</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-64 p-12 min-h-screen">
+<!-- Header Section -->
+<header class="mb-16">
+<h2 class="text-6xl font-headline font-bold text-on-surface tracking-tighter mb-4">Brand DNA</h2>
+<p class="text-on-surface-variant max-w-2xl text-lg leading-relaxed">
+                The core architectural identity of your brand. Upload existing assets to allow our AI to decode your visual language and persona.
+            </p>
+</header>
+<!-- Drop Zone Section -->
+<section class="grid grid-cols-12 gap-8 mb-24">
+<div class="col-span-12 lg:col-span-8 group">
+<div class="dashed-border h-[400px] rounded flex flex-col items-center justify-center p-12 relative overflow-hidden bg-white hover:bg-surface-container-low transition-all duration-500 cursor-pointer">
+<!-- Glow effect -->
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 blur-3xl transition-opacity duration-500"></div>
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="w-20 h-20 rounded-full bg-surface-container-low flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">upload_file</span>
+</div>
+<h3 class="text-2xl font-headline font-bold text-on-surface mb-2">Drop &amp; Analyze</h3>
+<p class="text-on-surface-variant mb-8 max-w-xs">
+                            Upload logos, style guides, or campaign imagery to synchronize your Brand DNA.
+                        </p>
+<button class="px-8 py-3 bg-white border border-primary/30 text-primary font-headline font-bold rounded hover:border-primary transition-colors">
+                            Browse Files
+                        </button>
+</div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-4 flex flex-col justify-center">
+<div class="p-8 border-l border-primary/20 bg-white/50">
+<span class="text-primary text-xs font-headline font-bold tracking-[0.3em] uppercase block mb-6">Extraction Metrics</span>
+<div class="space-y-8">
+<div>
+<div class="flex justify-between text-xs font-headline mb-2">
+<span class="text-on-surface-variant">Color Accuracy</span>
+<span class="text-on-surface">98%</span>
+</div>
+<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[98%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-xs font-headline mb-2">
+<span class="text-on-surface-variant">Type Classification</span>
+<span class="text-on-surface">High</span>
+</div>
+<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary-dim w-[85%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-xs font-headline mb-2">
+<span class="text-on-surface-variant">Persona Depth</span>
+<span class="text-on-surface">Contextual</span>
+</div>
+<div class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[72%]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Post-Upload Intelligence Canvas (Bento Style) -->
+<div class="grid grid-cols-12 gap-8">
+<!-- Color Palette Column -->
+<div class="col-span-12 md:col-span-5 flex flex-col gap-8">
+<div class="bg-white p-8 rounded border-l-4 border-primary shadow-sm group overflow-hidden">
+<h4 class="text-on-surface font-headline font-bold text-xl mb-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">palette</span>
+                        Extracted Palette
+                    </h4>
+<div class="space-y-4">
+<div class="flex items-center gap-4 group/item">
+<div class="w-16 h-16 rounded bg-[#0e0e0e] border border-outline/10 shadow-sm"></div>
+<div>
+<p class="text-xs font-headline font-bold text-on-surface tracking-widest">DEEP VOID</p>
+<p class="text-sm font-mono text-on-surface-variant">#0E0E0E</p>
+</div>
+<span class="material-symbols-outlined ml-auto opacity-0 group-hover/item:opacity-100 transition-opacity text-primary cursor-pointer">content_copy</span>
+</div>
+<div class="flex items-center gap-4 group/item">
+<div class="w-16 h-16 rounded bg-[#ca98ff] shadow-sm"></div>
+<div>
+<p class="text-xs font-headline font-bold text-on-surface tracking-widest">NEON VIOLET</p>
+<p class="text-sm font-mono text-on-surface-variant">#CA98FF</p>
+</div>
+<span class="material-symbols-outlined ml-auto opacity-0 group-hover/item:opacity-100 transition-opacity text-primary cursor-pointer">content_copy</span>
+</div>
+<div class="flex items-center gap-4 group/item">
+<div class="w-16 h-16 rounded bg-[#9c42f4] shadow-sm"></div>
+<div>
+<p class="text-xs font-headline font-bold text-on-surface tracking-widest">ELECTRIC PURPLE</p>
+<p class="text-sm font-mono text-on-surface-variant">#9C42F4</p>
+</div>
+<span class="material-symbols-outlined ml-auto opacity-0 group-hover/item:opacity-100 transition-opacity text-primary cursor-pointer">content_copy</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-high p-8 rounded relative overflow-hidden group h-full shadow-sm">
+<img alt="abstract liquid background" class="absolute inset-0 w-full h-full object-cover opacity-10 group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUSZJFDTQZkR36j-uV9q8QI4eRDotIoHfn0pkFBMemHwKSRtn760Q69NQztsjixyDt4NxM6vFBtfK78bw3-MNU7S9MYJy0CfeaLmSR0kzicnymtH91h7GXx-4MwQabTvF9SyzJBlWutGM3hNCnUT1P7SX7o4NGuu_FFE8c6wn2N5Pw_zCJrrsUcKojctugUw5bg2-zA5EhxGH-ZfrAfbgYHU-UzzcftpnvAv2DhbuiDJFgJGNczoHZmN0c8lZtdFOzw4OTc4ZtHqc"/>
+<div class="relative z-10">
+<h4 class="text-on-surface font-headline font-bold text-xl mb-4">Visual Rhythm</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                            Your brand leverages organic curves and dark tonal shifts to create a sense of mystery and premium exclusivity.
+                        </p>
+</div>
+</div>
+</div>
+<!-- Typography & Persona Column -->
+<div class="col-span-12 md:col-span-7 flex flex-col gap-8">
+<!-- Typography -->
+<div class="bg-white p-8 rounded border-l-4 border-secondary h-[320px] flex flex-col shadow-sm">
+<h4 class="text-on-surface font-headline font-bold text-xl mb-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">text_fields</span>
+                        Typography Samples
+                    </h4>
+<div class="flex-1 flex flex-col justify-between">
+<div class="border-b border-surface-container pb-6">
+<p class="text-primary text-xs font-headline font-bold tracking-widest mb-1 uppercase">Headline / Display</p>
+<h3 class="text-4xl font-headline font-bold text-on-surface">Space Grotesk</h3>
+</div>
+<div class="pt-6">
+<p class="text-secondary text-xs font-headline font-bold tracking-widest mb-1 uppercase">Body / Interface</p>
+<p class="text-2xl font-body text-on-surface">Inter (Medium, 400)</p>
+</div>
+</div>
+</div>
+<!-- Brand Persona Summary -->
+<div class="bg-white p-10 rounded shadow-sm relative overflow-hidden flex-1 border border-surface-container">
+<div class="absolute top-0 right-0 p-4">
+<span class="px-3 py-1 bg-secondary-container text-secondary text-[10px] font-headline font-bold rounded-full tracking-widest uppercase">AI Insight</span>
+</div>
+<h4 class="text-on-surface font-headline font-bold text-2xl mb-6">Brand Persona</h4>
+<div class="space-y-6">
+<p class="text-lg text-on-surface leading-relaxed font-light italic">
+                            "A cinematic curator for the digital vanguard. The persona is sophisticated yet accessible, utilizing high-contrast visuals to establish authority in technical spaces."
+                        </p>
+<div class="grid grid-cols-3 gap-4 pt-4">
+<div class="text-center p-4 bg-surface-container rounded">
+<p class="text-xs text-primary font-bold font-headline mb-1 uppercase tracking-tighter">Voice</p>
+<p class="text-sm text-on-surface font-medium">Architectural</p>
+</div>
+<div class="text-center p-4 bg-surface-container rounded">
+<p class="text-xs text-primary font-bold font-headline mb-1 uppercase tracking-tighter">Tone</p>
+<p class="text-sm text-on-surface font-medium">Pragmatic</p>
+</div>
+<div class="text-center p-4 bg-surface-container rounded">
+<p class="text-xs text-primary font-bold font-headline mb-1 uppercase tracking-tighter">Archetype</p>
+<p class="text-sm text-on-surface font-medium">The Sage</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Visual Hint -->
+<footer class="mt-24 text-center">
+<p class="text-outline text-xs font-headline tracking-[0.4em] uppercase mb-12">End of DNA Sequence</p>
+<div class="flex justify-center gap-12 opacity-20 text-primary">
+<span class="material-symbols-outlined text-4xl">fingerprint</span>
+<span class="material-symbols-outlined text-4xl">genetics</span>
+<span class="material-symbols-outlined text-4xl">hub</span>
+</div>
+</footer>
+</main>
+</body></html>

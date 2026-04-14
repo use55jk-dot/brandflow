@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#ffb873",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#5b3385",
+                        "on-tertiary-fixed-variant": "#6a3b00",
+                        "surface-dim": "#dadada",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#dcb8ff",
+                        "inverse-primary": "#dcb8ff",
+                        "on-secondary-container": "#5b3385",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-container-high": "#e8e8e8",
+                        "on-primary-container": "#eed9ff",
+                        "outline": "#7e7386",
+                        "surface-tint": "#8422dc",
+                        "on-background": "#1a1c1c",
+                        "tertiary": "#713f00",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#dcb8ff",
+                        "secondary-container": "#d0a3fe",
+                        "primary": "#6e00c1",
+                        "on-tertiary-container": "#ffdaba",
+                        "on-surface-variant": "#4c4354",
+                        "primary-fixed": "#efdbff",
+                        "background": "#f9f9f9",
+                        "primary-container": "#8a2be2",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e2e2e2",
+                        "outline-variant": "#cfc2d7",
+                        "on-primary-fixed-variant": "#6700b5",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffdcbf",
+                        "surface-container": "#eeeeee",
+                        "inverse-surface": "#2f3131",
+                        "secondary-fixed": "#efdbff",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-surface": "#1a1c1c",
+                        "on-tertiary-fixed": "#2d1600",
+                        "secondary": "#744b9f",
+                        "on-secondary-fixed": "#2c0051",
+                        "surface-container-low": "#f3f3f3",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#935400",
+                        "on-primary-fixed": "#2c0051",
+                        "surface": "#f9f9f9",
+                        "surface-bright": "#f9f9f9",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .radial-glow {
+            background: radial-gradient(circle at 50% 50%, rgba(138, 43, 226, 0.05) 0%, rgba(249, 249, 249, 0) 70%);
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface selection:bg-primary/20">
+<!-- TopNavBar Suppression: Page intent is Transactional (Signup) -->
+<main class="relative min-h-screen flex items-center justify-center px-6 overflow-hidden">
+<!-- Background Accents -->
+<div class="absolute inset-0 radial-glow pointer-events-none"></div>
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -left-24 w-96 h-96 bg-secondary/5 rounded-full blur-3xl"></div>
+<!-- Signup Container -->
+<div class="w-full max-w-[480px] z-10">
+<!-- Brand Anchor -->
+<div class="mb-12 text-center">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary mb-6 shadow-[0px_20px_40px_rgba(138,43,226,0.15)]">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<h1 class="font-headline text-4xl font-bold tracking-tighter text-on-surface mb-2">Curator</h1>
+<p class="font-body text-on-surface-variant text-sm tracking-tight">Join the digital gallery of tomorrow.</p>
+</div>
+<!-- Form Card -->
+<div class="glass-card border border-primary-container/15 rounded-xl p-8 md:p-10 shadow-[0px_20px_40px_rgba(138,43,226,0.06)]">
+<h2 class="font-headline text-2xl font-bold text-on-surface mb-8">Create Account</h2>
+<form class="space-y-6">
+<!-- Name Fields -->
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-1.5">
+<label class="font-label text-[10px] uppercase tracking-widest font-semibold text-on-surface-variant ml-1">First Name</label>
+<input class="w-full bg-surface-container-low border-none border-b-2 border-outline-variant focus:border-primary focus:ring-0 transition-all px-4 py-3 text-on-surface placeholder:text-outline text-sm rounded-lg" placeholder="John" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="font-label text-[10px] uppercase tracking-widest font-semibold text-on-surface-variant ml-1">Last Name</label>
+<input class="w-full bg-surface-container-low border-none border-b-2 border-outline-variant focus:border-primary focus:ring-0 transition-all px-4 py-3 text-on-surface placeholder:text-outline text-sm rounded-lg" placeholder="Doe" type="text"/>
+</div>
+</div>
+<!-- Email -->
+<div class="space-y-1.5">
+<label class="font-label text-[10px] uppercase tracking-widest font-semibold text-on-surface-variant ml-1">Email Address</label>
+<input class="w-full bg-surface-container-low border-none border-b-2 border-outline-variant focus:border-primary focus:ring-0 transition-all px-4 py-3 text-on-surface placeholder:text-outline text-sm rounded-lg" placeholder="curator@example.com" type="email"/>
+</div>
+<!-- Password -->
+<div class="space-y-1.5">
+<label class="font-label text-[10px] uppercase tracking-widest font-semibold text-on-surface-variant ml-1">Password</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-none border-b-2 border-outline-variant focus:border-primary focus:ring-0 transition-all px-4 py-3 text-on-surface placeholder:text-outline text-sm rounded-lg" placeholder="••••••••" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant/50 hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-xl" data-icon="visibility_off">visibility_off</span>
+</button>
+</div>
+</div>
+<!-- Submit Button -->
+<button class="w-full py-4 bg-gradient-to-br from-primary to-primary-container text-white font-semibold rounded-full shadow-[0px_8px_20px_rgba(110,0,193,0.25)] hover:shadow-[0px_12px_24px_rgba(110,0,193,0.35)] transition-all transform active:scale-[0.98] mt-4" type="submit">
+                        Create Account
+                    </button>
+</form>
+<div class="relative my-10">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-outline-variant/30"></div>
+</div>
+<div class="relative flex justify-center text-xs uppercase tracking-widest font-medium">
+<span class="bg-white/0 px-4 text-on-surface-variant">Or continue with</span>
+</div>
+</div>
+<!-- Social Auth -->
+<button class="w-full py-3.5 bg-surface-container-lowest border border-outline-variant/30 text-on-surface font-medium rounded-full flex items-center justify-center gap-3 hover:bg-surface-container-low transition-all transition-transform active:scale-[0.98]" type="button">
+<img alt="Google Logo" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWwyTJP7DjWVuL6l8pAAkz0nRAATYGTu3327KureLyuIMS4lR7W1Vla-vSZ_qGQxzzcN-L0a0tgasf5sNQFt4r0DKb5P1PcSpuhGyRW539eXIls712fZCdP1og7QiO4JVtagtmm_4uUC-85OhA-tDpBc-_QTnXnI_O7HXJkf2lr5-CIqCqIQRfFUsdScSbp6wVHHCqemCJ7lcN9aJ65G1JMKl0Y86GfMr5eLupalYtuHnqKej2bqT4qCWrqRLvcbQ0z3NsMkIe8KE"/>
+<span>Google</span>
+</button>
+<p class="mt-8 text-center text-sm text-on-surface-variant">
+                    Already have an account? 
+                    <a class="text-primary font-bold hover:underline ml-1" href="#">Login</a>
+</p>
+</div>
+<!-- Terms -->
+<p class="mt-8 text-center text-[10px] text-outline uppercase tracking-widest leading-relaxed px-4">
+                By creating an account, you agree to our <a class="underline hover:text-primary transition-colors" href="#">Terms of Service</a> and <a class="underline hover:text-primary transition-colors" href="#">Privacy Policy</a>.
+            </p>
+</div>
+</main>
+<!-- Footer Rendering -->
+<footer class="w-full border-t border-violet-500/15 bg-zinc-50/50 flex flex-col md:flex-row justify-between items-center px-12 py-8">
+<p class="font-body text-xs tracking-wide uppercase text-zinc-400">© 2024 Curator Digital. All rights reserved.</p>
+<div class="flex gap-8 mt-4 md:mt-0">
+<a class="font-body text-xs tracking-wide uppercase text-zinc-400 hover:text-violet-500 transition-opacity opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="font-body text-xs tracking-wide uppercase text-zinc-400 hover:text-violet-500 transition-opacity opacity-80 hover:opacity-100" href="#">Terms</a>
+<a class="font-body text-xs tracking-wide uppercase text-zinc-400 hover:text-violet-500 transition-opacity opacity-80 hover:opacity-100" href="#">Support</a>
+</div>
+</footer>
+</body></html>

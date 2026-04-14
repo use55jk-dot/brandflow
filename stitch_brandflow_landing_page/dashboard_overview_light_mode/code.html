@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BrandFlow | Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-container": "#f3f3f3",
+                "surface": "#f9f9f9",
+                "inverse-surface": "#0e0e0e",
+                "inverse-on-surface": "#ffffff",
+                "surface-container-highest": "#e8e8e8",
+                "on-secondary-fixed-variant": "#6e00c1",
+                "surface-tint": "#8A2BE2",
+                "on-surface-variant": "#4c4354",
+                "error-dim": "#d73357",
+                "on-tertiary-container": "#4d0015",
+                "tertiary-container": "#f7798b",
+                "surface-bright": "#ffffff",
+                "on-primary-fixed": "#ffffff",
+                "primary": "#6e00c1",
+                "surface-dim": "#f1f1f1",
+                "secondary-dim": "#8A2BE2",
+                "secondary-container": "#f0e6ff",
+                "on-secondary": "#ffffff",
+                "surface-container-low": "#fafafa",
+                "secondary": "#8A2BE2",
+                "tertiary": "#ff6e84",
+                "primary-fixed": "#8A2BE2",
+                "surface-container-lowest": "#ffffff",
+                "on-primary": "#ffffff",
+                "tertiary-fixed": "#ff909e",
+                "background": "#f9f9f9",
+                "on-tertiary": "#ffffff",
+                "on-surface": "#1a1c1c",
+                "on-tertiary-fixed-variant": "#711229",
+                "tertiary-fixed-dim": "#fa7c8d",
+                "secondary-fixed-dim": "#6e00c1",
+                "secondary-fixed": "#6e00c1",
+                "error": "#ff6e84",
+                "outline-variant": "#8a2be226",
+                "outline": "#4c435480",
+                "primary-dim": "#6e00c1",
+                "surface-container-high": "#ebebeb",
+                "primary-fixed-dim": "#6e00c1",
+                "on-primary-container": "#ffffff",
+                "on-secondary-fixed": "#ffffff",
+                "on-error-container": "#490013",
+                "tertiary-dim": "#f47788",
+                "on-tertiary-fixed": "#39000e",
+                "on-background": "#1a1c1c",
+                "on-error": "#ffffff",
+                "surface-variant": "#f3f3f3",
+                "on-secondary-container": "#1a0033",
+                "error-container": "#ffe8ea",
+                "on-primary-fixed-variant": "#ffffff",
+                "primary-container": "#6e00c1",
+                "inverse-primary": "#ca98ff"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "1rem"
+            },
+            "fontFamily": {
+                "headline": ["Space Grotesk"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9f9; color: #1a1c1c; }
+        .font-headline { font-family: 'Space Grotesk', sans-serif; }
+        .glass { background: #ffffff; border: 1px solid rgba(138, 43, 226, 0.15); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04); }
+        .neon-glow { box-shadow: 0 0 40px rgba(138, 43, 226, 0.06); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary selection:text-on-primary">
+<!-- SideNavBar (based on COMPONENTS_10) -->
+<aside class="fixed left-0 top-0 h-screen w-64 border-r border-[#8a2be2]/15 bg-white z-50 flex flex-col py-6 px-4 font-['Inter'] text-sm font-medium transition-all duration-200 ease-in-out">
+<div class="px-4 mb-8">
+<div class="text-2xl font-bold text-[#1a1c1c] tracking-tighter font-headline mb-1">BrandFlow</div>
+<div class="text-[10px] uppercase tracking-[0.2em] text-[#6e00c1] font-medium opacity-80">Creative Intelligence</div>
+</div>
+<nav class="flex-1 space-y-2">
+<!-- Active Tab -->
+<a class="flex items-center gap-3 px-4 py-3 text-[#6e00c1] bg-[#f3f3f3] border-r-4 border-[#6e00c1] transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#4c4354] hover:bg-[#f3f3f3] hover:text-[#6e00c1] transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="fingerprint">fingerprint</span>
+<span>Brand DNA</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#4c4354] hover:bg-[#f3f3f3] hover:text-[#6e00c1] transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="palette">palette</span>
+<span>Creative Studio</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#4c4354] hover:bg-[#f3f3f3] hover:text-[#6e00c1] transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+<span>Assets Library</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#4c4354] hover:bg-[#f3f3f3] hover:text-[#6e00c1] transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+<div class="mt-auto space-y-4">
+<button class="w-full py-3 bg-[#6e00c1] text-white font-bold rounded-lg text-xs tracking-wider uppercase transition-transform active:scale-95 shadow-lg shadow-primary/20">
+                Upgrade to Pro
+            </button>
+<div class="flex items-center justify-between px-4 py-3 text-[#4c4354] hover:text-[#6e00c1] cursor-pointer transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="light_mode">light_mode</span>
+<span class="text-sm font-headline">Light Mode</span>
+</div>
+<div class="w-8 h-4 bg-surface-container-high rounded-full relative">
+<div class="absolute left-0.5 top-0.5 w-3 h-3 bg-primary rounded-full"></div>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="ml-64 min-h-screen flex flex-col">
+<!-- TopAppBar (based on COMPONENTS_10) -->
+<header class="w-full h-16 sticky top-0 z-40 bg-[#f9f9f9]/80 backdrop-blur-md flex justify-between items-center px-8 shadow-[0px_20px_40px_rgba(138,43,226,0.06)]">
+<div class="flex items-center gap-8">
+<h1 class="text-[#1a1c1c] font-['Space_Grotesk'] font-bold text-lg tracking-tight">Dashboard Overview</h1>
+<nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+<a class="text-[#4c4354] hover:text-[#6e00c1] transition-colors duration-300" href="#">Social Creator</a>
+<a class="text-[#4c4354] hover:text-[#6e00c1] transition-colors duration-300" href="#">Mimic Pro</a>
+<a class="text-[#4c4354] hover:text-[#6e00c1] transition-colors duration-300" href="#">Background Remover</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-[#4c435480] text-sm" data-icon="search">search</span>
+<input class="bg-[#f3f3f3] border border-[#8a2be2]/15 rounded-full py-1.5 pl-10 pr-4 text-xs focus:ring-1 focus:ring-primary focus:outline-none w-64 transition-all" placeholder="Search assets..." type="text"/>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#4c4354] hover:text-[#6e00c1] transition-colors" data-icon="notifications">notifications</button>
+<button class="material-symbols-outlined text-[#4c4354] hover:text-[#6e00c1] transition-colors" data-icon="help_outline">help_outline</button>
+<div class="flex items-center gap-3 pl-4 border-l border-[#8a2be2]/15">
+<div class="text-right">
+<div class="text-xs font-bold text-[#1a1c1c] leading-none">Alex Rivera</div>
+<div class="text-[10px] text-[#4c4354]">Creative Director</div>
+</div>
+<img alt="User profile" class="w-8 h-8 rounded-full border border-primary/20 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy81AVhQZUb46mSebU-HQPfRNBfN6vPtKEL261AiC5-HQoHYttv7mfr_KY2W1K85B0u-FNuZnvVvHPK5j-7uIkhv4EP96EJctS4Veyws9nUoGYirMbdVoHhc0Il_jaApsf7uQQk3b57UtNASDuDqgA2mFK_qLY3J8Kkl2L0v5Vnh3BXrrqJglGNCYR5n4D4EPjEg1WCZIIiS1d9l91wovrE6XPcVMvhDycWIYxDy2M6k1UzdZM-ty_kAMyzbedeTja8WnX3XCMGPs"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Canvas -->
+<main class="flex-1 p-8 space-y-8 max-w-7xl">
+<!-- Hero Section: Brand Health -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<div class="lg:col-span-2 glass rounded-xl p-8 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 blur-[80px] -mr-32 -mt-32"></div>
+<div class="relative z-10">
+<div class="flex justify-between items-start mb-12">
+<div>
+<h2 class="text-[#4c4354] text-xs font-bold tracking-[0.2em] uppercase mb-2">Brand Resonance Score</h2>
+<div class="text-5xl font-headline font-bold text-[#1a1c1c]">94.2<span class="text-primary text-2xl ml-1">/100</span></div>
+</div>
+<div class="px-3 py-1 bg-primary/10 border border-primary/20 rounded text-primary text-[10px] font-bold uppercase tracking-widest">Optimal</div>
+</div>
+<div class="flex gap-2 h-2 items-end">
+<div class="flex-1 h-full bg-primary rounded-full"></div>
+<div class="flex-1 h-full bg-primary rounded-full"></div>
+<div class="flex-1 h-full bg-primary rounded-full"></div>
+<div class="flex-1 h-full bg-primary rounded-full"></div>
+<div class="flex-1 h-3 bg-primary rounded-full shadow-[0_0_12px_rgba(110,0,193,0.3)]"></div>
+<div class="flex-1 h-full bg-[#f3f3f3] rounded-full"></div>
+<div class="flex-1 h-full bg-[#f3f3f3] rounded-full"></div>
+</div>
+<div class="mt-4 text-[#4c4354] text-xs">Your brand's visual consistency has improved by <span class="text-primary font-bold">12%</span> this month.</div>
+</div>
+</div>
+<div class="glass rounded-xl p-8 flex flex-col justify-between">
+<div>
+<h3 class="text-[#4c4354] text-xs font-bold tracking-[0.2em] uppercase mb-4">Quick Actions</h3>
+<div class="space-y-3">
+<button class="w-full flex items-center justify-between p-3 bg-[#fafafa] rounded border border-[#8a2be2]/15 hover:border-primary/40 transition-all group">
+<span class="text-sm font-medium">New AI Variant</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="w-full flex items-center justify-between p-3 bg-[#fafafa] rounded border border-[#8a2be2]/15 hover:border-primary/40 transition-all group">
+<span class="text-sm font-medium">Audit Style Guide</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="pt-6 mt-6 border-t border-[#8a2be2]/15 flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-[#f0e6ff] flex items-center justify-center">
+<span class="material-symbols-outlined text-[#6e00c1]" data-icon="bolt">bolt</span>
+</div>
+<div>
+<div class="text-[10px] text-[#4c4354] uppercase font-bold">Active Engine</div>
+<div class="text-sm font-bold text-[#1a1c1c]">Mimic Pro v2.4</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Recent Designs & Performance -->
+<section class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Recent Design 1 -->
+<div class="md:col-span-2 h-[400px] glass rounded-xl relative group overflow-hidden cursor-pointer">
+<img alt="Recent Design" class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxAXCkjgrLMtrzIbjE6ZMt8pQaRXNdg0nH3Uo0O5bhfQtlEkkntlytT9gc0kWOqHPKMiX_Wz9CCaE0foRkn-h9ocAReNBUghPPiIwbqnlU7fpXYMiFYFQxGCh0AvRrNDW8D-nNkbj3OcEo6j6YkUD2XSlIqdhvyknwY6oiOCniJWzTKM_4s0mM1pXwpTx-eaRvvnO_o-BWtrrB7Zsr6ltzq2XVccBKAbqqk3ZsE6G27zZWITOzzcNZra4whbwtWu9JTfvx-F4c5BE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-white/80 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<div class="flex justify-between items-end">
+<div>
+<span class="text-[10px] px-2 py-0.5 bg-primary/10 text-primary rounded uppercase tracking-widest font-bold mb-3 inline-block">Social Media</span>
+<h4 class="text-2xl font-headline font-bold text-[#1a1c1c]">Futuristic Campaign v4</h4>
+</div>
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-white bg-surface-container-highest flex items-center justify-center text-[10px] font-bold text-[#1a1c1c]">AR</div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-primary text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-xs" data-icon="add">add</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Stats Card 1 -->
+<div class="glass rounded-xl p-6 flex flex-col justify-between">
+<div class="w-10 h-10 rounded-full bg-primary/10 border border-primary/20 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="trending_up">trending_up</span>
+</div>
+<div>
+<div class="text-3xl font-headline font-bold text-[#1a1c1c] mb-1">1.4k</div>
+<div class="text-xs text-[#4c4354] font-medium">Asset Interactions</div>
+<div class="mt-4 flex items-center gap-1 text-[10px] text-primary font-bold">
+<span class="material-symbols-outlined text-[10px]" data-icon="arrow_upward">arrow_upward</span>
+                            24% vs last week
+                        </div>
+</div>
+</div>
+<!-- Stats Card 2 -->
+<div class="glass rounded-xl p-6 flex flex-col justify-between">
+<div class="w-10 h-10 rounded-full bg-[#ff6e84]/10 border border-[#ff6e84]/20 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-[#ff6e84]" data-icon="inventory">inventory</span>
+</div>
+<div>
+<div class="text-3xl font-headline font-bold text-[#1a1c1c] mb-1">284</div>
+<div class="text-xs text-[#4c4354] font-medium">New Assets Created</div>
+<div class="mt-4 flex items-center gap-1 text-[10px] text-[#ff6e84] font-bold">
+<span class="material-symbols-outlined text-[10px]" data-icon="arrow_upward">arrow_upward</span>
+                            8% vs last week
+                        </div>
+</div>
+</div>
+<!-- Recent Design 2 -->
+<div class="h-[280px] glass rounded-xl relative group overflow-hidden cursor-pointer">
+<img alt="Recent Design" class="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBipW69-LEjMCduHYZW9L3cwi_j-nvWnzjT2JGx4D9S0xh6Y7HLXBaHHS6AVBbydB5Vn2I163mHWlbZW7kYkcxv_DUYVZV8aMBs3XcLcTyTj7_iLLYwBJG6NAp97w8W98THJWoCLwZpUqJbT3kS13nKMBe1YH7KIwY0mtgbLhSJ9jRryKDr9SvW8Op_E1JulpK5Mlj0DvIbbpWiotLj6U4CE4jViQY5UQj_t0fJkrjutATlXVg_YzWBw1VCkI0cIl1be0e283WgdkU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-white/90 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<h4 class="text-lg font-headline font-bold text-[#1a1c1c]">Brand Portal UI</h4>
+<p class="text-[10px] text-[#4c4354]">Modified 2h ago</p>
+</div>
+</div>
+<!-- Asset Performance Table -->
+<div class="md:col-span-3 glass rounded-xl p-8">
+<div class="flex justify-between items-center mb-8">
+<h3 class="font-headline font-bold text-lg text-[#1a1c1c]">Top Performing Assets</h3>
+<button class="text-xs text-primary font-bold uppercase tracking-widest hover:underline">View All</button>
+</div>
+<div class="space-y-6">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded bg-[#f3f3f3] overflow-hidden border border-[#8a2be2]/15">
+<img alt="Asset" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlwLQXfgar6533lFoJO7fLd0E1UyiinpZoYjHyxicx3O-ibXa34hYxWyfXXHIfiyMfLP__TAG7HZRIjGqSBigkB9Gq5zqAFaWUEYUx_jPlKNOnXMIRKniiD4FTcR97kq7UdtBPQjLSpTSrU8sISnEgS2YH_dW3ox721c-1UIEdzfqNKeG-ll3Uv40N2ZEE0A-UJkBRbXp3d7mjVLWU3EGjlMsBUlnaMjXWRY_TNe2tTGN_2CkRZmEmHiM_TlxhOl_p6ilEmHYVcXE"/>
+</div>
+<div>
+<div class="text-sm font-bold text-[#1a1c1c]">Neon_Pulse_Ad_01</div>
+<div class="text-[10px] text-[#4c4354]">PNG • 2048x2048</div>
+</div>
+</div>
+<div class="flex items-center gap-12">
+<div class="text-right">
+<div class="text-sm font-bold text-[#1a1c1c]">8.2%</div>
+<div class="text-[10px] text-[#4c4354] uppercase">CTR</div>
+</div>
+<div class="text-right">
+<div class="text-sm font-bold text-[#1a1c1c]">4.2k</div>
+<div class="text-[10px] text-[#4c4354] uppercase">Views</div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded bg-[#f3f3f3] overflow-hidden border border-[#8a2be2]/15">
+<img alt="Asset" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXed4k4mZa7VrB4mkxQnn01PXoRnkKBNy3qMiihYVFl0P52GkJH3gutBKEOHPskue9ah8bogiqAdjAB9c22cSqhYvijQwMrX4mOj0lprqFABHUpsVFjLJCuSj-P_K2ozM0v2bgYMMLpJ5geOVaZlQFB9mbqljXwPnBveuwYUgRdTU5EcLyF2lvrckp96iBMD9cL3hr9TSvL66NDMttTz_8wtHNMnU9EBFPftEB7rpo8VdYJtmbAgA9p3TLwxcDc9w_1KhLr-FeMZA"/>
+</div>
+<div>
+<div class="text-sm font-bold text-[#1a1c1c]">Metal_Core_Banner</div>
+<div class="text-[10px] text-[#4c4354]">SVG • Vector</div>
+</div>
+</div>
+<div class="flex items-center gap-12">
+<div class="text-right">
+<div class="text-sm font-bold text-[#1a1c1c]">12.5%</div>
+<div class="text-[10px] text-[#4c4354] uppercase">CTR</div>
+</div>
+<div class="text-right">
+<div class="text-sm font-bold text-[#1a1c1c]">1.8k</div>
+<div class="text-[10px] text-[#4c4354] uppercase">Views</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+</body></html>

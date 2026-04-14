@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#f3f3f3",
+                    "surface": "#ffffff",
+                    "inverse-surface": "#1a1c1c",
+                    "inverse-on-surface": "#f9f9f9",
+                    "surface-container-highest": "#e6e6e6",
+                    "on-secondary-fixed-variant": "#6e00c1",
+                    "surface-tint": "#8a2be2",
+                    "on-surface-variant": "#4c4354",
+                    "error-dim": "#ba1a1a",
+                    "on-tertiary-container": "#311000",
+                    "tertiary-container": "#ffdbcb",
+                    "surface-bright": "#f9f9f9",
+                    "on-primary-fixed": "#24005a",
+                    "primary": "#8a2be2",
+                    "surface-dim": "#ded8e1",
+                    "secondary-dim": "#ccc2db",
+                    "secondary-container": "#e8def8",
+                    "on-secondary": "#332d41",
+                    "surface-container-low": "#f7f2fa",
+                    "secondary": "#625b71",
+                    "tertiary": "#7d5260",
+                    "primary-fixed": "#eaddff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#ffd8e4",
+                    "background": "#f9f9f9",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1a1c1c",
+                    "on-tertiary-fixed-variant": "#633b48",
+                    "tertiary-fixed-dim": "#efb8c8",
+                    "secondary-fixed-dim": "#ccc2db",
+                    "secondary-fixed": "#e8def8",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c9c5d0",
+                    "outline": "#79747e",
+                    "primary-dim": "#6e00c1",
+                    "surface-container-high": "#ece6f0",
+                    "primary-fixed-dim": "#d0bcff",
+                    "on-primary-container": "#24005a",
+                    "on-secondary-fixed": "#1d192b",
+                    "on-error-container": "#410002",
+                    "tertiary-dim": "#efb8c8",
+                    "on-tertiary-fixed": "#31111d",
+                    "on-background": "#1a1c1c",
+                    "on-error": "#ffffff",
+                    "surface-variant": "#e7e0eb",
+                    "on-secondary-container": "#1d192b",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed-variant": "#4f008c",
+                    "primary-container": "#eaddff",
+                    "inverse-primary": "#d0bcff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: #ffffff;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+        .glass-card:hover {
+            border-color: #8a2be2;
+            box-shadow: 0 12px 24px -10px rgba(138, 43, 226, 0.15);
+            transform: translateY(-2px);
+        }
+        .metadata-overlay {
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover .metadata-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- SideNavBar Shell -->
+<aside class="fixed left-0 top-0 h-screen w-64 bg-white border-r border-[#8a2be2]/15 flex flex-col py-6 px-4 z-50">
+<div class="px-4 mb-8">
+<h1 class="font-['Space_Grotesk'] text-2xl font-bold text-[#1a1c1c] tracking-tighter">BrandFlow</h1>
+<p class="text-[10px] text-primary font-bold tracking-widest uppercase mt-1">Creative Intelligence</p>
+</div>
+<nav class="flex-1 space-y-1 font-['Inter'] text-sm font-medium">
+<a class="flex items-center gap-3 px-4 py-3 text-[#4c4354] hover:bg-[#f3f3f3] hover:text-[#6e00c1] transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                Dashboard
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#4c4354] hover:bg-[#f3f3f3] hover:text-[#6e00c1] transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="fingerprint">fingerprint</span>
+                Brand DNA
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#4c4354] hover:bg-[#f3f3f3] hover:text-[#6e00c1] transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="palette">palette</span>
+                Creative Studio
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#6e00c1] bg-[#f3f3f3] border-r-4 border-[#6e00c1] transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+                Assets Library
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#4c4354] hover:bg-[#f3f3f3] hover:text-[#6e00c1] transition-all duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                Settings
+            </a>
+</nav>
+<div class="px-4 mt-auto">
+<button class="w-full py-3 bg-primary text-white font-bold text-xs rounded-lg active:scale-95 transition-transform tracking-wider uppercase">
+                Upgrade to Pro
+            </button>
+</div>
+</aside>
+<!-- TopAppBar Shell -->
+<header class="flex justify-between items-center px-8 h-16 ml-64 w-[calc(100%-16rem)] sticky top-0 z-40 bg-[#f9f9f9] border-b border-[#f3f3f3] shadow-[0px_20px_40px_rgba(138,43,226,0.06)]">
+<div class="flex items-center gap-8">
+<span class="font-['Space_Grotesk'] font-bold text-lg text-[#6e00c1]">Creative Studio</span>
+<nav class="hidden lg:flex gap-6 text-sm font-medium text-[#4c4354]">
+<a class="hover:text-[#6e00c1] transition-colors duration-300" href="#">Social Creator</a>
+<a class="hover:text-[#6e00c1] transition-colors duration-300" href="#">Mimic Pro</a>
+<a class="hover:text-[#6e00c1] transition-colors duration-300" href="#">Background Remover</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline text-lg">search</span>
+<input class="bg-surface-container border-none focus:ring-1 focus:ring-primary text-sm rounded-full pl-10 pr-4 py-1.5 w-64 outline-none text-on-surface-variant" placeholder="Search assets..." type="text"/>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<button class="hover:text-primary transition-colors cursor-pointer active:scale-95"><span class="material-symbols-outlined" data-icon="notifications">notifications</span></button>
+<button class="hover:text-primary transition-colors cursor-pointer active:scale-95"><span class="material-symbols-outlined" data-icon="help_outline">help_outline</span></button>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-primary/20">
+<img alt="User profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdy4WiF17pv0vGnThttNrBjfsG1mm7KgjdQeWOBSCNd-5EFYcMn_hDYtWusVFzBzkSWQAJwkSdABqGRJAPMhTq9-CUwynAsPOA8PDq8JISxI3MFuc6Y_ADW-FtuZDGlOfAyNz1XaeEk8tTcDHYGXuRxbegpZ0k7HefALD1YPKjWo91ObS_bFpARkiGB23zxzJgwXyB02vPGjZRBdeLFM4NV7djFDEveYF3T_rv412_LkB11jihu3ZvR0NmVeNSOrvX9W-WOb9FV_c"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="ml-64 p-8 min-h-screen bg-white">
+<div class="max-w-7xl mx-auto space-y-16">
+<!-- Hero Header Section -->
+<section class="space-y-4">
+<h2 class="font-headline text-5xl font-bold tracking-tighter text-on-surface">Assets Library</h2>
+<div class="flex items-center gap-4">
+<div class="flex gap-2">
+<button class="px-4 py-1.5 rounded-full bg-primary-container text-on-primary-container text-xs font-bold tracking-tight">All Assets</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container text-on-surface-variant hover:text-primary text-xs font-bold tracking-tight transition-colors">Recent</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container text-on-surface-variant hover:text-primary text-xs font-bold tracking-tight transition-colors">Favorites</button>
+</div>
+<div class="h-4 w-px bg-outline-variant/30 mx-2"></div>
+<button class="flex items-center gap-2 text-xs font-bold text-primary hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-sm">filter_list</span>
+                        Sort by Date
+                    </button>
+</div>
+</section>
+<!-- Uploaded Products Section -->
+<section class="space-y-8">
+<div class="flex items-center justify-between">
+<h3 class="font-headline text-xl font-bold tracking-tight">Uploaded Products</h3>
+<button class="text-sm font-bold text-primary flex items-center gap-1 hover:underline">
+                        View All <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<!-- Grid: Asymmetric Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Card 1 -->
+<div class="glass-card group relative aspect-[4/5] rounded-xl overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8I8r1FQjDlDyCZ2Y8_jNmXkX9-syvHbxqUS4QoN9gMz4c3Ga6fQ8mXsqtnAcUPO9JToPGOGlLyss3spdl_8Bfxar07ytxh0A5VRFQPqByNl_lQLTWGN0tEyqexWn2ROMr-zNRQBUg00cEuwAmoo9FUQFclX_GQWPHkse3uvc6DFVqfUbhgzIof2z48X4fKGvR2pp_W0Ah_A6uD0XbNHK3X4pT8_bFmPCu1nC2otKwpcOS6HpHbUcpje-mPteiT1wlGmfeHd2fnI8"/>
+<div class="metadata-overlay absolute inset-0 bg-gradient-to-t from-white via-white/80 to-transparent flex flex-col justify-end p-6">
+<p class="text-primary text-[10px] font-bold tracking-[0.2em] uppercase mb-1">Product Type</p>
+<h4 class="text-on-surface text-lg font-bold mb-2">Essential Hoodie</h4>
+<div class="flex justify-between items-center text-on-surface-variant text-xs font-medium">
+<span>Oct 24, 2023</span>
+<span class="px-2 py-0.5 bg-primary-container text-on-primary-container rounded text-[10px] font-bold">RAW</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="glass-card group relative aspect-[4/5] rounded-xl overflow-hidden cursor-pointer lg:mt-8">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACHdO_htw3kWROjCNzrS2JSQoF_Hdg4dnYHYQJmVg8uIzUDJPnKp_n99krpOTZOUr-M8mA6GbAFd6e-GTqOeJ-BQ1SoMRpVE6TZ06VUkRAptP4kwdeDcIp4BRLMbL8PsKFzG0w3r3sAjFe44ZjeWRJC7uK6LfrGmLXJ0RFYTx63xeVlSoQeVt9IpMcJj4Q_Y-digotv35eb3fv1k3_8rmgXf7-6T2XHsIqqdqHSAh48dHjZg1R54fP6NCbD8rCCJ43Av2xKT7jgGg"/>
+<div class="metadata-overlay absolute inset-0 bg-gradient-to-t from-white via-white/80 to-transparent flex flex-col justify-end p-6">
+<p class="text-primary text-[10px] font-bold tracking-[0.2em] uppercase mb-1">Product Type</p>
+<h4 class="text-on-surface text-lg font-bold mb-2">Matte Vessel</h4>
+<div class="flex justify-between items-center text-on-surface-variant text-xs font-medium">
+<span>Oct 22, 2023</span>
+<span class="px-2 py-0.5 bg-primary-container text-on-primary-container rounded text-[10px] font-bold">PNG</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="glass-card group relative aspect-[4/5] rounded-xl overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPc57rf8Shkt40UnRI3brLocQ62Wy2AJJ5Uz44Sn-9dG9gUrXXXxLxpPKedvI9W_WGn6CXFfARw5vaF2mZnZaxXWjITan-OUJJjc2c-6hUYiW6YcGE2MidPLvejtYfqdT_R_BZ7lG1tyjfLyoUUGSwoX3wtDPppT-oUJwvesjLGzq9w2wMavuhP-6_xChWJL_kVeqkoorJWxqlhpCjbJ-oDRkL9Eax-ghsGBBS5pIYWsUsleGGxSyrNXte8mm4lH2HrHu9xv1FffU"/>
+<div class="metadata-overlay absolute inset-0 bg-gradient-to-t from-white via-white/80 to-transparent flex flex-col justify-end p-6">
+<p class="text-primary text-[10px] font-bold tracking-[0.2em] uppercase mb-1">Product Type</p>
+<h4 class="text-on-surface text-lg font-bold mb-2">Velocity Runner</h4>
+<div class="flex justify-between items-center text-on-surface-variant text-xs font-medium">
+<span>Oct 20, 2023</span>
+<span class="px-2 py-0.5 bg-primary-container text-on-primary-container rounded text-[10px] font-bold">OBJ</span>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="glass-card group relative aspect-[4/5] rounded-xl overflow-hidden cursor-pointer lg:mt-8">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCD2MKvDCzRX3_ClZIk4Crg_amWBrN4PvIxx86DRopEJZOm08PKTPsnzMM3NiFiobaSh4FXlG9PbD6d6RQdaVQiua0hLWnTw8JDHMiPNQ6QpUv5s7-VQCknuwWHH1HIRISaRT6bMcXoMnhXeosSBSXX4jEBmACWwCmXgZXgpTVmoH8wqFvXAhDgbgqNnqGBYfjLubPNQnJdlI9Uujvhvra9xUx02y8HoNEiyxP6ITyF9l-NqE6_MPf7YKiYxIZpBJfLNnj5iQe_9b8"/>
+<div class="metadata-overlay absolute inset-0 bg-gradient-to-t from-white via-white/80 to-transparent flex flex-col justify-end p-6">
+<p class="text-primary text-[10px] font-bold tracking-[0.2em] uppercase mb-1">Product Type</p>
+<h4 class="text-on-surface text-lg font-bold mb-2">Chronos Silver</h4>
+<div class="flex justify-between items-center text-on-surface-variant text-xs font-medium">
+<span>Oct 18, 2023</span>
+<span class="px-2 py-0.5 bg-primary-container text-on-primary-container rounded text-[10px] font-bold">RAW</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- AI Generated Works Section -->
+<section class="space-y-8 pb-16">
+<div class="flex items-center justify-between">
+<h3 class="font-headline text-xl font-bold tracking-tight flex items-center gap-2 text-on-surface">
+                        AI Generated Works
+                        <span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+</h3>
+<div class="flex gap-4">
+<button class="p-2 rounded-lg bg-surface-container text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined">grid_view</span>
+</button>
+<button class="p-2 rounded-lg bg-surface-container text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined">view_agenda</span>
+</button>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[250px]">
+<!-- Large Featured AI Item -->
+<div class="glass-card group relative md:col-span-2 md:row-span-2 rounded-xl overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[2s]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzh0HENZZN0Oue_e09gq9RqnYgY0xjxFMJ0BaF22G4Vz5V5w_1NxUQTSdfrVohVd-bSB1FKPuNsXSw7rKyG7BJsMSjZjHiZs5TzJFcCDc6TJ4C8L8AzvqiC0QntVAP80ixVWHQKnkbf6zCx_bd22pLuPJY2D6OE-fkO68rhm012iycILSanoniLAOnPYRZI4vZvabtg6BodjNdptHSHggUGLB08jI1fvjdZfpn3lOonMD2zubRk0d9dRtFPWD-FH6OtE0jvltRAoI"/>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-primary text-white rounded-full text-[10px] font-bold tracking-widest uppercase shadow-lg">Masterpiece</span>
+</div>
+<div class="metadata-overlay absolute inset-0 bg-gradient-to-t from-white via-white/40 to-transparent flex flex-col justify-end p-8">
+<p class="text-primary text-xs font-bold tracking-[0.3em] uppercase mb-2">Campaign Series</p>
+<h4 class="text-on-surface text-3xl font-headline font-bold mb-4">Ethereal Flux v2</h4>
+<div class="flex gap-6 text-sm font-bold text-on-surface-variant">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">schedule</span> 2h ago</span>
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">bolt</span> Prompt: "Liquid Void"</span>
+</div>
+</div>
+</div>
+<!-- Small AI Item 1 -->
+<div class="glass-card group relative rounded-xl overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAv47Fne3rw_MRmvA1XJEU9mTT3a0z4uiScrOTLh9ZzA18tp_O5syLkEeNKvhvf90ysQN1yhmw1uJ_qTMhUK_cw90cioajAzdrhFn_elgMLtNRzkvNU5Im1-YYRsKgDUu3oVgSCwNDYiFNWwS4KiPBJZ-3C9ZBgVy1BYdhG5T3SlT_xFV_cDOn_6s3FPq5TeOQWj25-lM2sK-fKAywgw-udjg4fbzia0onoNlPPis5ZDgV5RIBkgXR5ZWqlK-FzADbHxxeZ3k8ltM"/>
+<div class="metadata-overlay absolute inset-0 bg-white/90 flex flex-col items-center justify-center text-center p-4">
+<h4 class="text-on-surface font-bold">Neon Gateway</h4>
+<p class="text-on-surface-variant text-xs mt-1 font-medium">Concept Art • 12.10.23</p>
+<button class="mt-4 px-6 py-2 bg-primary text-white text-[10px] font-bold uppercase rounded-lg hover:bg-primary-dim transition-all">Details</button>
+</div>
+</div>
+<!-- Small AI Item 2 -->
+<div class="glass-card group relative rounded-xl overflow-hidden cursor-pointer">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA20hq8QAAjBgRlyR6Bn0cx6knrVDdsEfbLGNE-J7zqksW4k3-sczacaUS47k-33eLryeVMbZ3jx2ozvF2zwt3icEUszrWz1lhiSTl8CCvjMwjGGbAsrC5dxzAvSo2bmbYRQquTUbrvASZ7gW7TxpJJsEUavr-UO40JQbPZnltVW-52poBrW1RHIyUGmFAg7cOnyeKfbPglBzUF82omvI_ajcC34J_7T6uIGV5seS00_jVq9kf8pUDi69pr8nQnrIQGpEvvDkq3exk"/>
+<div class="metadata-overlay absolute inset-0 bg-white/90 flex flex-col items-center justify-center text-center p-4">
+<h4 class="text-on-surface font-bold">Crystal Core</h4>
+<p class="text-on-surface-variant text-xs mt-1 font-medium">Texture Pack • 11.10.23</p>
+<button class="mt-4 px-6 py-2 bg-primary text-white text-[10px] font-bold uppercase rounded-lg hover:bg-primary-dim transition-all">Details</button>
+</div>
+</div>
+<!-- Long AI Item -->
+<div class="glass-card group relative md:col-span-3 rounded-xl overflow-hidden cursor-pointer h-48 mt-4">
+<div class="absolute inset-0 flex items-center">
+<div class="w-1/3 h-full overflow-hidden">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfk8BpsfITBgCURZ8jncEBbtgs3SLKmb1mZlJ3NIvBRtz12jtVOB3rRWqzED7eCje5ByYlj4du0RHzv3ChsPp4_XeVBuRejNqP-oRsVgpwNc1NiZsQUZQZuK-HmcSeitZxCZu3kHoJoNyb0jL0HQgBq1iTM0zWbHAQqlR9b1iECSPwJJoFw98gSqI6WT7aEBw27F-0T4gW46RL4NhLEQB6vybIW_cy5gJgKAuM9xZNAJTqO9yXWvsKN-ShD8SeCe5vp4jjsHuDXZY"/>
+</div>
+<div class="w-2/3 p-8 flex flex-col justify-center">
+<span class="text-primary text-[10px] font-bold tracking-[0.2em] uppercase mb-1">Batch Generation</span>
+<h4 class="text-on-surface text-xl font-bold">Shadow Play UI Kit</h4>
+<p class="text-on-surface-variant text-sm mt-2 max-w-lg font-medium">Generated 24 variation sets based on the Kinetic Void design system guidelines for mobile interfaces.</p>
+<div class="flex gap-4 mt-4">
+<span class="text-[10px] font-bold bg-surface-container px-2 py-1 rounded text-outline uppercase">4.2k px</span>
+<span class="text-[10px] font-bold bg-surface-container px-2 py-1 rounded text-outline uppercase">300 DPI</span>
+<span class="text-[10px] font-bold bg-surface-container px-2 py-1 rounded text-outline uppercase">Wide Gamut</span>
+</div>
+</div>
+</div>
+<div class="absolute right-8 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-primary text-4xl">open_in_new</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-8 right-8 w-14 h-14 bg-primary text-white rounded-full shadow-xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-50">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</body></html>
